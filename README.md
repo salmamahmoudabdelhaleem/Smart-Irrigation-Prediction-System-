@@ -12,35 +12,6 @@ Numerical Features: Soil_pH, Soil_Moisture, Organic_Carbon, Electrical_Conductiv
 Categorical Features: Soil_Type (4 unique), Crop_Type (6 unique), Crop_Growth_Stage (4 unique), Season (3 unique), Irrigation_Type (4 unique), Water_Source (4 unique), Mulching_Used (2 unique), and Region (5 unique).
 
 
-🧠 System Architecture:
-            +----------------------+
-            |   Raw Dataset        |
-            +----------+-----------+
-                       |
-                       v
-            +----------------------+
-            | Data Preprocessing   |
-            | - Cleaning          |
-            | - Encoding          |
-            | - Scaling           |
-            +----------+-----------+
-                       |
-                       v
-            +----------------------+
-            | Feature Matrix (X)   |
-            +----------+-----------+
-                       |
-                       v
-            +----------------------+
-            | Neural Network Model |
-            | (Dense Layers)       |
-            +----------+-----------+
-                       |
-                       v
-            +----------------------+
-            | Prediction Output    |
-            | Low / Medium / High  |
-            +----------------------+
 
 🎯Methodology:
 Data Preprocessing To prepare the data for the neural network, the following transformations were applied:
